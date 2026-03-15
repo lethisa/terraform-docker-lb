@@ -2,24 +2,26 @@
 
 [![Terraform](https://img.shields.io/badge/Terraform-%3E%3D%201.3-blue)](https://www.terraform.io/)
 [![Provider](https://img.shields.io/badge/AzureRM-%7E%3E%203.0-blue)](https://registry.terraform.io/providers/hashicorp/docker)
-[![Terraform Registry](https://img.shields.io/badge/Terraform%20Registry-Module-blue.svg)](https://registry.terraform.io/modules/lethisa/lb/docker)
+[![Terraform Registry](https://img.shields.io/badge/Terraform%20Registry-Module-blue.svg)](https://registry.terraform.io/modules/lethisa/lbgit /docker)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 <!-- markdownlint-disable MD033 -->
 <!-- markdownlint-disable MD060 -->
 <!-- BEGIN_TF_DOCS -->
 
+
 ## Requirements
 
 | Name | Version |
 |------|---------|
+| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.3.0 |
 | <a name="requirement_docker"></a> [docker](#requirement\_docker) | ~> 3.6.2 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_docker"></a> [docker](#provider\_docker) | ~> 3.6.2 |
+| <a name="provider_docker"></a> [docker](#provider\_docker) | 3.6.2 |
 
 ## Modules
 
