@@ -2,13 +2,12 @@
 
 [![Terraform](https://img.shields.io/badge/Terraform-%3E%3D%201.3-blue)](https://www.terraform.io/)
 [![Provider](https://img.shields.io/badge/AzureRM-%7E%3E%203.0-blue)](https://registry.terraform.io/providers/hashicorp/docker)
-[![Terraform Registry](https://img.shields.io/badge/Terraform%20Registry-Module-blue.svg)](https://registry.terraform.io/modules/lethisa/lbgit /docker)
+[![Terraform Registry](https://img.shields.io/badge/Terraform%20Registry-Module-blue.svg)](https://registry.terraform.io/modules/lethisa/lb/docker)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 <!-- markdownlint-disable MD033 -->
 <!-- markdownlint-disable MD060 -->
 <!-- BEGIN_TF_DOCS -->
-
 
 ## Requirements
 
